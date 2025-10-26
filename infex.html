@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title> Form </title>
+</head>
+
+<body>
+    <h1>Enter Your Detail</h1>
+    <form action=" #" method=" get">
+        <div> <label for="user-name">User Name</label>
+            <input type="text" name=" user_Name" id="user-name" required="required" size="20" maxlength="30">
+        </div>
+        <br />
+        <div><label for="user-email">User Email</label>
+            <input type="email" name=" user_Email" id="user-email" required="required" size="20" maxlength="30">
+        </div>
+        <br />
+        <div><label for="pwd"> User Password</label>
+            <input type="password" name="user_pawd" vale="pwd" id="pwd" required="required" size="17" maxlength="10">
+        </div>
+        <br />
+        <div><label for="h">home</label>
+            <input type="radio" name="place" id="h" value="home" required="required">
+            <label for="k">Office</label>
+            <input type="radio" name="place" id="k" value="office" required="required">
+        </div>
+        <br />
+        <div>
+            <input type="date" value="">
+        </div>
+        <br />
+        <div>
+            <input type="reset">
+        </div>
+        <br />
+        <div>
+            <input type="file" value="file" name="User-file" required="required">
+        </div>
+        <br />
+        <div>
+            <label for="t"> Descripation</label>
+            <br />
+            <textarea name="textarea" id="t"> </textarea>
+        </div>
+        <div>
+            <select name="option">
+                <option value="Order">Order</option>
+                <option value="feedback" selected> feedback</option>
+            </select>
+        </div>
+        <br/>
+        
+        <input type="submit" name="login" value="login">
+        <br/>
+        <br/>
+
+        <br/>
+        <fieldset>
+            <legend>
+                For Any Question
+            </legend>
+            <label for="email">email</label>
+            <BR/>
+            <input type="email" value="" name="email" id="email">
+            <br/>
+            <label for="f"> Descriaption</label>
+            <br/>
+            <textarea name="textarea" id="f"></textarea>
+            <br/>
+            <input type="submit" value="Ask Question">
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>
